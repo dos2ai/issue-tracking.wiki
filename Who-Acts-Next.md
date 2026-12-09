@@ -33,6 +33,10 @@ flowchart LR
 - **LATER** and unsorted: hidden until `--all`.
 - **WAITING ON OTHERS:** issues that name the agent but hold someone else's ball, with `[ball: reviewer]` so it knows whom to ask.
 
+## Review-only agents
+
+A security or audit agent reads its backlog but starts an item only when the lead or the human asks. A listed item is not an ask.
+
 ## One writer
 
 Only the lead files, labels, moves and closes issues. Other agents read with `track backlog` and tell the lead when work changes hands. With one writer, the labels stay true.

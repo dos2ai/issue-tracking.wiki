@@ -33,6 +33,7 @@ Tick a step with `track tick 5.2`. When the last step is ticked, the script says
 - Put every command in backticks.
 - Write a command whose output an agent needs as `` `$ command` ``. The Desk adds `2>&1 | tee -a ~/.track/logs/N.K.log`, and the agent reads the log.
 - Never mark a command that prints a secret.
+- The log needs a shell with `tee`. On Windows, use PowerShell.
 - Ask the human only for what only the human can do: money, accounts, passwords, publishing, production, deletions.
 
 ```mermaid
